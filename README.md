@@ -119,7 +119,7 @@ Dataset: [Brazilian E-Commerce Public Dataset by Olist (Kaggle)](https://www.kag
 
 ## 🏗️ Data Model
 
-Snowflake schema dengan `orders` sebagai fact table utama dan `order_items` sebagai fact table granular per item, dihubungkan ke 6 dimension/reference table.
+Snowflake-style relational model dengan orders sebagai fact table utama dan order_items sebagai fact table granular per item. Model terdiri dari 2 fact tables, 4 dimension tables, dan 2 reference tables yang mendukung analisis customer, product, seller, payment, review, dan logistics.
 
 📄 Lihat diagram ERD lengkap: [`docs/step5-data-modeling.md`](./docs/step5-data-modeling.md)
 
